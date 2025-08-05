@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Bands</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+  <!-- NAVBAR -->
+<header>
+    <nav class="navbar navbar-expand-lg custom-navbar" role="navigation">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <!-- Menu da navbar alinhado à esquerda -->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Serviços</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Bandas
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#three-days-grace">Three Days Grace</a></li>
+                            <li><a class="dropdown-item" href="#breaking-benjamin">Breaking Benjamin</a></li>
+                            <li><a class="dropdown-item" href="#bullet-for-my-valentine">Bullet for My Valentine</a></li>
+                            <li><a class="dropdown-item" href="#linkin-park">Linkin Park</a></li>
+                            <li><a class="dropdown-item" href="#motionless-in-white">Motionless In White</a></li>
+                            <li><a class="dropdown-item" href="#slipknot">Slipknot</a></li>
+                            <li><a class="dropdown-item" href="#system-of-a-down">System of a Down</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Contato</a>
+                    </li>
+                </ul>
+
+                <!-- Botões de acessibilidade à direita -->
+                <div class="d-flex align-items-center" id="accessibility-toolbar">
+                    <button onclick="changeFontSize('increase')" class="btn btn-sm btn-outline-light me-2"
+                        aria-label="Aumentar fonte">A+</button>
+                    <button onclick="changeFontSize('decrease')" class="btn btn-sm btn-outline-light me-2"
+                        aria-label="Diminuir fonte">A-</button>
+                    <button onclick="toggleContrast()" class="btn btn-sm btn-outline-warning"
+                        aria-label="Ativar ou desativar contraste alto">Contraste</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <!-- NAVBAR -->
+
+    <!-- MAIN CONTENT AREA -->
+ <main class="container py-5" style="color: white;">
+    <!-- Three Days Grace -->
+    <!-- Three Days Grace -->
+    <section id="three-days-grace" class="band-card">
+        <div class="card">
+            <img src="https://w0.peakpx.com/wallpaper/321/509/HD-wallpaper-three-days-grace-one-x-one-x-rock-cover.jpg" class="card-img-top" alt="Three Days Grace">
+            <div class="card-body">
+                <h2 class="card-title">Three Days Grace</h2>
+                <p class="card-text">Three Days Grace é uma banda de rock canadense formada em 1992...</p>
+                <h4>Álbuns Famosos</h4>
+                <ul>
+                    <li>Three Days Grace (2003)</li>
+                    <li>One-X (2006)</li>
+                    <li>Life Starts Now (2009)</li>
+                    <li>Human (2015)</li>
+                </ul>
+                <h4>Músicas Populares</h4>
+                <ul>
+                    <li>Animal I Have Become</li>
+                    <li>Never Too Late</li>
+                    <li>Riot</li>
+                    <li>I Hate Everything About You</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Breaking Benjamin -->
+    <!-- Breaking Benjamin -->
+<section id="breaking-benjamin" class="band-card">
+    <div class="card">
+        <img src="https://i0.wp.com/heights-photos.s3.amazonaws.com/wp-content/uploads/2018/04/03143049/breaking-benjamin-online.jpg?fit=1920%2C1080&ssl=1" class="card-img-top" alt="Breaking Benjamin">
+        <div class="card-body">
+            <h2 class="card-title">Breaking Benjamin</h2>
+            <p class="card-text">Breaking Benjamin é uma banda de rock alternativo dos EUA, formada em 1999. Com uma sonoridade que mistura metal alternativo e post-grunge, a banda ficou conhecida por suas poderosas baladas e riffs pesados.</p>
+            <h4>Álbuns Famosos</h4>
+            <ul>
+                <li>We Are Not Alone (2004)</li>
+                <li>Phobia (2006)</li>
+                <li>Dear Agony (2009)</li>
+                <li>Ember (2018)</li>
+            </ul>
+            <h4>Músicas Populares</h4>
+            <ul>
+                <li>The Diary of Jane</li>
+                <li>Breath</li>
+                <li>So Cold</li>
+                <li>I Will Not Bow</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Bullet For My Valentine -->
+<section id="bullet-for-my-valentine" class="band-card">
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/2018_RiP_-_Bullet_for_My_Valentine_-_by_2eight_-_8SC9190.jpg/1024px-2018_RiP_-_Bullet_for_My_Valentine_-_by_2eight_-_8SC9190.jpg" class="card-img-top" alt="Bullet For My Valentine">
+        <div class="card-body">
+            <h2 class="card-title">Bullet For My Valentine</h2>
+            <p class="card-text">Bullet for My Valentine é uma banda de metalcore galesa formada em 1998. A banda mistura elementos de metalcore com hard rock e tem uma forte influência de heavy metal clássico.</p>
+            <h4>Álbuns Famosos</h4>
+            <ul>
+                <li>The Poison (2005)</li>
+                <li>Scream Aim Fire (2008)</li>
+                <li>Fever (2010)</li>
+                <li>Gravity (2018)</li>
+            </ul>
+            <h4>Músicas Populares</h4>
+            <ul>
+                <li>Tears Don't Fall</li>
+                <li>Scream Aim Fire</li>
+                <li>Waking the Demon</li>
+                <li>Worthless</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Linkin Park -->
+<section id="linkin-park" class="band-card">
+    <div class="card">
+        <img src="https://confererock.com.br/wp-content/uploads/2022/10/LinkinParkHybridTheory.jpg" class="card-img-top" alt="Linkin Park">
+        <div class="card-body">
+            <h2 class="card-title">Linkin Park</h2>
+            <p class="card-text">Linkin Park é uma banda de rock alternativo dos Estados Unidos, formada em 1996. A banda ficou famosa por seu som único, que mistura rock, rap e elementos eletrônicos, sendo pioneira no estilo nu-metal.</p>
+            <h4>Álbuns Famosos</h4>
+            <ul>
+                <li>Hybrid Theory (2000)</li>
+                <li>Reanimation (2002)</li>
+                <li>Meteora (2003)</li>
+                <li>A Thousand Suns (2010)</li>
+            </ul>
+            <h4>Músicas Populares</h4>
+            <ul>
+                <li>In the End</li>
+                <li>Somewhere I Belong</li>
+                <li>Crawling</li>
+                <li>Numb</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Motionless in White -->
+<section id="motionless-in-white" class="band-card">
+    <div class="card">
+        <img src="https://concord.com/wp-content/uploads/revslider/motionless-in-white/motionless-in-white-banner.jpg" class="card-img-top" alt="Motionless In White">
+        <div class="card-body">
+            <h2 class="card-title">Motionless In White</h2>
+            <p class="card-text">Motionless in White é uma banda de metalcore dos Estados Unidos, formada em 2005. Conhecida por seu estilo gótico e temas de horror, a banda mistura elementos de metal extremo com rock industrial.</p>
+            <h4>Álbuns Famosos</h4>
+            <ul>
+                <li>Creatures (2010)</li>
+                <li>Infamous (2012)</li>
+                <li>Graveyard Shift (2017)</li>
+            </ul>
+            <h4>Músicas Populares</h4>
+            <ul>
+                <li>Voices</li>
+                <li>Reincarnate</li>
+                <li>America</li>
+                <li>570</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Slipknot -->
+<section id="slipknot" class="band-card">
+    <div class="card">
+        <img src="https://rollingstone.com.br/media/_versions/slipknot_1999_pequena_widelg.jpg" class="card-img-top" alt="Slipknot">
+        <div class="card-body">
+            <h2 class="card-title">Slipknot</h2>
+            <p class="card-text">Slipknot é uma banda de metal dos Estados Unidos formada em 1995. Conhecida por seu visual marcante e sonoridade agressiva, a banda é uma das pioneiras do nu-metal e do metal alternativo.</p>
+            <h4>Álbuns Famosos</h4>
+            <ul>
+                <li>Slipknot (1999)</li>
+                <li>Iowa (2001)</li>
+                <li>Vol. 3: (The Subliminal Verses) (2004)</li>
+                <li>All Hope Is Gone (2008)</li>
+            </ul>
+            <h4>Músicas Populares</h4>
+            <ul>
+                <li>Duality</li>
+                <li>Psychosocial</li>
+                <li>Before I Forget</li>
+                <li>Wait and Bleed</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- System of a Down -->
+<section id="system-of-a-down" class="band-card">
+    <div class="card">
+        <img src="https://blog.documentodoestudante.com.br/blog/wp-content/uploads/2025/02/system-of-a-down-53dff3149ce3f.jpg" class="card-img-top" alt="System of a Down">
+        <div class="card-body">
+            <h2 class="card-title">System of a Down</h2>
+            <p class="card-text">System of a Down é uma banda de metal alternativo formada em 1994. A banda é conhecida por suas letras politicamente engajadas, além de mesclar metal com influências de música do Oriente Médio.</p>
+            <h4>Álbuns Famosos</h4>
+            <ul>
+                <li>Toxicity (2001)</li>
+                <li>Steal This Album! (2002)</li>
+                <li>Mezmerize (2005)</li>
+                <li>Hypnotize (2005)</li>
+            </ul>
+            <h4>Músicas Populares</h4>
+            <ul>
+                <li>Chop Suey!</li>
+                <li>Toxicity</li>
+                <li>B.Y.O.B.</li>
+                <li>Sugar</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+</main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p>&copy; 2025 Rock Bands - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+    let currentFontSize = 100;
+    let contrastMode = false;
+
+    function changeFontSize(action) {
+        if (action === 'increase' && currentFontSize < 150) currentFontSize += 10;
+        else if (action === 'decrease' && currentFontSize > 80) currentFontSize -= 10;
+        
+        document.body.style.fontSize = currentFontSize + '%';
+    }
+
+    function toggleContrast() {
+        contrastMode = !contrastMode;
+        document.body.classList.toggle('high-contrast', contrastMode);
+    }
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+
+</html>

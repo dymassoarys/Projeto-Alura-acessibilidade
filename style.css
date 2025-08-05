@@ -1,0 +1,138 @@
+/* =================== TEXTO E CORES MODERNAS =================== */
+
+/* NAVBAR */
+.custom-navbar {
+    background-color: #121212;
+    padding: 18px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+}
+
+.custom-navbar .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.custom-navbar .nav-link {
+    color: #d1d1d1 !important; /* Cinza claro moderno */
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #00f2ff !important; /* Ciano neon no hover */
+}
+
+.custom-navbar .dropdown-menu {
+    background-color: #1a1a1a;
+    border: none;
+}
+
+.custom-navbar .dropdown-item {
+    color: #ccc;
+    text-align: center;
+}
+
+.custom-navbar .dropdown-item:hover {
+    background-color: #00f2ff;
+    color: #000;
+}
+
+/* CARDS DAS BANDAS */
+.band-card .card {
+    background: linear-gradient(145deg, #1e1e1e, #111); 
+    border: 1px solid #2c2c2c;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 40px;
+    box-shadow: 0 0 12px rgba(0, 255, 174, 0.08); /* leve brilho */
+    transition: all 0.3s ease-in-out;
+    color: #f1f1f1;
+}
+
+.band-card .card:hover {
+    transform: scale(1.015);
+    box-shadow: 0 0 25px rgba(0, 255, 174, 0.2);
+}
+
+.band-card .card-img-top {
+    height: 300px;
+    object-fit: cover;
+    filter: brightness(0.85) contrast(1.2);
+}
+
+.band-card .card-body {
+    padding: 25px;
+    background-color: rgba(15, 15, 15, 0.85);
+}
+
+.band-card .card-title {
+    font-size: 2rem;
+    color: #00ffae; /* Verde ácido moderno */
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 4px #000;
+}
+
+.band-card .card-text {
+    font-size: 1rem;
+    color: #b0b0b0; /* cinza claro para leitura confortável */
+    line-height: 1.6;
+}
+
+.band-card h4 {
+    color: #4dabf7; /* Azul claro moderno */
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.band-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.band-card li::before {
+    content: "🎧 ";
+    margin-right: 8px;
+    color: #00ffae;
+}
+
+/* FOOTER */
+footer {
+    background-color: #121212;
+    color: #aaa;
+    padding: 25px 0;
+    font-size: 14px;
+    text-align: center;
+    border-top: 1px solid #222;
+    margin-top: 50px;
+}
+
+
+/* ALTO CONTRASTE */
+.high-contrast {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+.high-contrast a,
+.high-contrast .nav-link,
+.high-contrast .dropdown-item {
+    color: #ffff00 !important;
+    background-color: #000 !important;
+}
+
+.high-contrast .card,
+.high-contrast .card-body {
+    background-color: #000 !important;
+    color: #fff !important;
+    border: 2px solid #fff !important;
+}
+
+.high-contrast img {
+    filter: grayscale(100%) brightness(80%) contrast(150%);
+}
